@@ -29,3 +29,13 @@
 > * DELETE Like
 
 
+***
+
+## Backend Routes
+
+> Posts
+> > * GET /api/posts/:userId
+
+***
+
+## Frontend Routes
