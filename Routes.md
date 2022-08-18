@@ -3,10 +3,10 @@
 ## Backend Routes
 
 > Posts
-> > * GET    /api/posts/:ownerId
-> > * POST   /api/posts
-> > * PUT    /api/posts/:id
-> > * DELETE /api/posts/:id
+> > * GET    > /api/posts/:ownerId
+> > * POST   > /api/posts
+> > * PUT    > /api/posts/:id
+> > * DELETE > /api/posts/:id
 
 > Notes
 > > * GET    /api/posts/:id/notes
