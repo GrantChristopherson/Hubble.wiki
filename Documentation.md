@@ -4,16 +4,28 @@
 1. Posts
 > * GET Posts
 > * CREATE new Posts
-> * UPDATE your previously created Posts
+> * UPDATE one of your previously created Posts
 > * DELETE a Post you had created 
 
 
 2. Notes
-> * Get all Notes by Post Id
-> * Get all Notes by User Id
-> * Create a new Note
-> * Update an existing Note of yours
+> * GET all Notes by Post Id
+> * GET all Notes by User Id
+> * CREATE a new Note
+> * UPDATE an existing Note of yours
+> * DELETE a Note you've created
+
+
 3. Follows
+> * GET all Followings of current User
+> * GET all Followers of yours
+> * Add Following (CREATE, Follow)
+> * DELETE Following (Unfollow)
+
+
 4. Likes
+> * GET all Liked Posts by current User
+> * Add Like (CREATE)
+> * DELETE Like
 
 
