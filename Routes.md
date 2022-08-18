@@ -9,10 +9,10 @@
 > > * DELETE /api/posts/:id
 
 > Notes
-> > * GET    /api/posts/:id
+> > * GET    /api/posts/:id/notes
 > > * GET    /api/notes/:ownerId
-> > * POST   /api/posts/
-> > * PUT    /api/notes/:id
+> > * POST   /api/posts/:id/notes
+> > * PUT    /api/posts/:id/notes/:id
 > > * DELETE /api/notes/:id
 
 > Follows
