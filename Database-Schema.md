@@ -1,3 +1,4 @@
 
-![tumblr-dbschema (1)](https://user-images.githubusercontent.com/103155560/185657836-abb2b400-5a10-4f23-a3e5-e4468026bbd4.png)
+
+![tumblr-dbschema (2)](https://user-images.githubusercontent.com/103155560/185658001-41397908-0165-493e-803f-1cf7fd9218e0.png)
 
